@@ -1,5 +1,5 @@
-const version = 'ea0bde1e5c435f7e'
-const precache = ["./","manifest.json","icon-192.png","icon-512.png","assets/index-ANtFP40i.js","assets/index-BT7d4F0M.css"]
+const version = 'b88e0041b67042f7'
+const precache = ["./","manifest.json","icon-192.png","icon-512.png","assets/index-DddDBMH2.js","assets/index-DqhIq1Vf.css"]
 const prefix = `novena-aparecida:${self.registration.scope}:`
 const name = prefix + version
 const scope = new URL(self.registration.scope)
